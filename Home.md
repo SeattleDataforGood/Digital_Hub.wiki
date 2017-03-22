@@ -8,8 +8,8 @@ The development agenda for the Digital Hub team is currently as follows:
 * Create YouTube screen cap tutorials for key use cases
 * Refine presentation of Project Details on public website sections
 
-## Streamline member signup and communication## 
+## Streamline member signup and communication ## 
 * Create one-stop shop for signup to web, email, slack, etc
 * Create YouTube screen cap tutorials for key use cases
 
-## Create tools that allow easy knowledge sharing by members through website posts## 
+## Create tools that allow easy knowledge sharing by members through website posts ## 
